@@ -1,0 +1,15 @@
+node_modules/
+.turbo/
+.expo/
+.next/
+dist/
+coverage/
+android/
+ios/
+.env
+.env.*
+!.env.example
+*.pmtiles
+next-env.d.ts
+expo-env.d.ts
+*.log

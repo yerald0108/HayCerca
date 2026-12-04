@@ -1,0 +1,4 @@
+{
+  "extends": "@haycerca/config/tsconfig",
+  "include": ["src"]
+}

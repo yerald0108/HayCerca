@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "HayCerca",
+    "slug": "haycerca",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "platforms": ["android"],
+    "android": {
+      "package": "dev.yerald.haycerca"
+    },
+    "plugins": ["@maplibre/maplibre-react-native"]
+  }
+}

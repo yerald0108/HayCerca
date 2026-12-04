@@ -1,0 +1,11 @@
+packages:
+  - apps/*
+  - packages/*
+
+# Metro (React Native) resuelve mejor con node_modules plano.
+nodeLinker: hoisted
+
+onlyBuiltDependencies:
+  - esbuild
+  - sharp
+  - unrs-resolver

@@ -1,0 +1,7 @@
+pnpm-lock.yaml
+.next
+.expo
+.turbo
+dist
+next-env.d.ts
+expo-env.d.ts
