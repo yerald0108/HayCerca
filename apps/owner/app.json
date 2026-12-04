@@ -7,6 +7,12 @@
     "platforms": ["android"],
     "android": {
       "package": "dev.yerald.haycerca.negocio"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "62eeece9-e46c-4e7f-b57c-938f772fcbd8"
+      }
+    },
+    "owner": "yeraldagf"
   }
 }

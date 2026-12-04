@@ -8,6 +8,12 @@
     "android": {
       "package": "dev.yerald.haycerca"
     },
-    "plugins": ["@maplibre/maplibre-react-native"]
+    "plugins": ["@maplibre/maplibre-react-native"],
+    "extra": {
+      "eas": {
+        "projectId": "17da87be-0178-4d47-ad18-64cf3cd350c2"
+      }
+    },
+    "owner": "yeraldagf"
   }
 }
