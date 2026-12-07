@@ -6,7 +6,7 @@ Encuentra qué MIPYME cercana tiene el producto que buscas. Piloto en Boyeros, L
 
 | Ruta              | Contenido                                          |
 | ----------------- | -------------------------------------------------- |
-| `apps/user`       | App móvil única: usuarios y dueños (Expo, Android) |
+| `apps/mobile`     | App móvil única: usuarios y dueños (Expo, Android) |
 | `apps/admin`      | Panel de administración (Next.js)                  |
 | `packages/shared` | Esquemas zod, tipos y design tokens                |
 | `packages/config` | Configuración de TypeScript y ESLint               |
@@ -28,7 +28,7 @@ pnpm install
 
 ```powershell
 pnpm --filter @haycerca/admin dev     # panel en http://localhost:3000
-pnpm --filter @haycerca/user start    # Metro, requiere el development build instalado
+pnpm --filter @haycerca/mobile start    # Metro, requiere el development build instalado
 ```
 
 La app no funciona en Expo Go.
@@ -45,7 +45,7 @@ pnpm format:check
 
 ## Builds con EAS
 
-Desde `apps\user`. La primera vez, `eas init`.
+Desde `apps\mobile`. La primera vez, `eas init`.
 
 ```powershell
 eas build --platform android --profile preview       # APK autónomo para probar sin PC
@@ -55,7 +55,7 @@ eas build --platform android --profile development   # APK para desarrollar con 
 ## Pruebas
 
 - Vitest: `packages/shared` y `apps/admin`.
-- Jest con Testing Library: `apps/user`.
+- Jest con Testing Library: `apps/mobile`.
 - Prioridad del MVP: esquemas zod, sincronización offline y actualización de stock del dueño.
 
 ## Convenciones
