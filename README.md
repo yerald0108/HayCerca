@@ -4,14 +4,13 @@ Encuentra qué MIPYME cercana tiene el producto que buscas. Piloto en Boyeros, L
 
 ## Estructura
 
-| Ruta              | Contenido                               |
-| ----------------- | --------------------------------------- |
-| `apps/user`       | App del usuario final (Expo, Android)   |
-| `apps/owner`      | App del dueño de MIPYME (Expo, Android) |
-| `apps/admin`      | Panel de administración (Next.js)       |
-| `packages/shared` | Esquemas zod, tipos y design tokens     |
-| `packages/config` | Configuración de TypeScript y ESLint    |
-| `docs`            | Decisiones técnicas y deuda pendiente   |
+| Ruta              | Contenido                                          |
+| ----------------- | -------------------------------------------------- |
+| `apps/user`       | App móvil única: usuarios y dueños (Expo, Android) |
+| `apps/admin`      | Panel de administración (Next.js)                  |
+| `packages/shared` | Esquemas zod, tipos y design tokens                |
+| `packages/config` | Configuración de TypeScript y ESLint               |
+| `docs`            | Decisiones técnicas y deuda pendiente              |
 
 ## Requisitos
 
@@ -30,10 +29,9 @@ pnpm install
 ```powershell
 pnpm --filter @haycerca/admin dev     # panel en http://localhost:3000
 pnpm --filter @haycerca/user start    # Metro, requiere el development build instalado
-pnpm --filter @haycerca/owner start
 ```
 
-Las apps no funcionan en Expo Go.
+La app no funciona en Expo Go.
 
 ## Comprobaciones (raíz del proyecto)
 
@@ -47,7 +45,7 @@ pnpm format:check
 
 ## Builds con EAS
 
-Desde `apps\user` o `apps\owner`. La primera vez, `eas init`.
+Desde `apps\user`. La primera vez, `eas init`.
 
 ```powershell
 eas build --platform android --profile preview       # APK autónomo para probar sin PC
@@ -57,7 +55,7 @@ eas build --platform android --profile development   # APK para desarrollar con 
 ## Pruebas
 
 - Vitest: `packages/shared` y `apps/admin`.
-- Jest con Testing Library: `apps/user` y `apps/owner`.
+- Jest con Testing Library: `apps/user`.
 - Prioridad del MVP: esquemas zod, sincronización offline y actualización de stock del dueño.
 
 ## Convenciones

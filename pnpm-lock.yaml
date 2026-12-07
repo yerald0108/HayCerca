@@ -73,64 +73,6 @@ importers:
         specifier: 5.1.2
         version: 5.1.2(@types/node@24.19.4)(jsdom@31.0.1)(vite@8.4.1(@types/node@24.19.4)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))
 
-  apps/owner:
-    dependencies:
-      '@haycerca/shared':
-        specifier: workspace:*
-        version: link:../../packages/shared
-      expo:
-        specifier: ~57.0.34
-        version: 57.0.34(@babel/core@7.29.17)(@expo/dom-webview@57.0.1)(react-dom@19.2.3(react@19.2.3))(react-native@0.86.3(@babel/core@7.29.17)(@react-native/jest-preset@0.86.3(@babel/core@7.29.17)(react@19.2.3))(@types/react@19.2.18)(react@19.2.3))(react@19.2.3)(typescript@6.0.3)
-      expo-dev-client:
-        specifier: ~57.0.22
-        version: 57.0.22(expo@57.0.34)(react-native@0.86.3(@babel/core@7.29.17)(@react-native/jest-preset@0.86.3(@babel/core@7.29.17)(react@19.2.3))(@types/react@19.2.18)(react@19.2.3))
-      expo-status-bar:
-        specifier: ~57.0.1
-        version: 57.0.1(expo@57.0.34)(react-native@0.86.3(@babel/core@7.29.17)(@react-native/jest-preset@0.86.3(@babel/core@7.29.17)(react@19.2.3))(@types/react@19.2.18)(react@19.2.3))(react@19.2.3)
-      lucide-react-native:
-        specifier: 1.86.0
-        version: 1.86.0(@types/react@19.2.18)(react-native-svg@15.15.4(react-native@0.86.3(@babel/core@7.29.17)(@react-native/jest-preset@0.86.3(@babel/core@7.29.17)(react@19.2.3))(@types/react@19.2.18)(react@19.2.3))(react@19.2.3))(react-native@0.86.3(@babel/core@7.29.17)(@react-native/jest-preset@0.86.3(@babel/core@7.29.17)(react@19.2.3))(@types/react@19.2.18)(react@19.2.3))(react@19.2.3)
-      react:
-        specifier: 19.2.3
-        version: 19.2.3
-      react-native:
-        specifier: 0.86.3
-        version: 0.86.3(@babel/core@7.29.17)(@react-native/jest-preset@0.86.3(@babel/core@7.29.17)(react@19.2.3))(@types/react@19.2.18)(react@19.2.3)
-      react-native-safe-area-context:
-        specifier: ~5.7.0
-        version: 5.7.0(react-native@0.86.3(@babel/core@7.29.17)(@react-native/jest-preset@0.86.3(@babel/core@7.29.17)(react@19.2.3))(@types/react@19.2.18)(react@19.2.3))(react@19.2.3)
-      react-native-svg:
-        specifier: 15.15.4
-        version: 15.15.4(react-native@0.86.3(@babel/core@7.29.17)(@react-native/jest-preset@0.86.3(@babel/core@7.29.17)(react@19.2.3))(@types/react@19.2.18)(react@19.2.3))(react@19.2.3)
-    devDependencies:
-      '@haycerca/config':
-        specifier: workspace:*
-        version: link:../../packages/config
-      '@testing-library/react-native':
-        specifier: 13.3.3
-        version: 13.3.3(jest@29.7.0(@types/node@24.19.4))(react-native@0.86.3(@babel/core@7.29.17)(@react-native/jest-preset@0.86.3(@babel/core@7.29.17)(react@19.2.3))(@types/react@19.2.18)(react@19.2.3))(react-test-renderer@19.2.3(react@19.2.3))(react@19.2.3)
-      '@types/jest':
-        specifier: 29.5.14
-        version: 29.5.14
-      '@types/react':
-        specifier: ~19.2.2
-        version: 19.2.18
-      eslint-config-expo:
-        specifier: ~57.0.2
-        version: 57.0.2(eslint@9.39.5(jiti@2.7.0))(typescript@6.0.3)
-      jest:
-        specifier: 29.7.0
-        version: 29.7.0(@types/node@24.19.4)
-      jest-expo:
-        specifier: ~57.0.6
-        version: 57.0.6(@babel/core@7.29.17)(@react-native/jest-preset@0.86.3(@babel/core@7.29.17)(react@19.2.3))(expo@57.0.34)(jest@29.7.0(@types/node@24.19.4))(react-native@0.86.3(@babel/core@7.29.17)(@react-native/jest-preset@0.86.3(@babel/core@7.29.17)(react@19.2.3))(@types/react@19.2.18)(react@19.2.3))(react@19.2.3)
-      react-test-renderer:
-        specifier: 19.2.3
-        version: 19.2.3(react@19.2.3)
-      typescript:
-        specifier: ~6.0.3
-        version: 6.0.3
-
   apps/user:
     dependencies:
       '@haycerca/shared':
