@@ -20,7 +20,7 @@ export function MapProbe() {
         <Text style={styles.text}>
           Mapa guardado en el teléfono: {(state.sizeBytes / 1024 / 1024).toFixed(1)} MB
         </Text>
-        <Map style={styles.map} mapStyle={buildBasemapStyle(state.uri)}>
+        <Map style={styles.map} mapStyle={buildBasemapStyle(state.uri, state.glyphsUri)}>
           <Camera initialViewState={{ center: SANTIAGO_DE_LAS_VEGAS, zoom: 14 }} />
         </Map>
         <Pressable style={styles.button} onPress={remove} accessibilityRole="button">

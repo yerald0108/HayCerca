@@ -11,6 +11,7 @@
 | TypeScript 6.0 y ESLint 9         | Versiones compatibles con las herramientas de Expo y Next                |
 | Solo Android en el MVP            | Mercado objetivo                                                         |
 | Sin librería de estilos           | `StyleSheet` y tokens compartidos bastan                                 |
+| Glifos del mapa en Supabase       | Etiquetas sin conexión; se descargan junto al mapa (carpeta `fonts/`)    |
 
 ## Decisiones de producto para fases siguientes
 
