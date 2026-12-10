@@ -52,11 +52,17 @@ eas build --platform android --profile preview       # APK autónomo para probar
 eas build --platform android --profile development   # APK para desarrollar con Metro
 ```
 
+## Backend
+
+El esquema, las reglas y los pasos tras cada migración están en `docs/modelo-de-datos.md`.
+El cliente de Supabase y los tipos se importan desde `@haycerca/shared/supabase`.
+
 ## Pruebas
 
 - Vitest: `packages/shared` y `apps/admin`.
 - Jest con Testing Library: `apps/mobile`.
 - Prioridad del MVP: esquemas zod, sincronización offline y actualización de stock del dueño.
+- Seguridad del backend: `supabase/tests/seguridad.sql`, se ejecuta contra el proyecto y no deja datos.
 
 ## Convenciones
 
