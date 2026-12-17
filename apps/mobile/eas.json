@@ -10,14 +10,22 @@
       "android": {
         "buildType": "apk"
       },
-      "pnpm": "10.34.9"
+      "pnpm": "10.34.9",
+      "env": {
+        "EXPO_PUBLIC_SUPABASE_URL": "https://oumuyxotmdqbipipntnf.supabase.co",
+        "EXPO_PUBLIC_SUPABASE_PUBLISHABLE_KEY": "sb_publishable_aUmHnyHboWZ6Omp7n_wN3g_Hq-8ocHI"
+      }
     },
     "preview": {
       "distribution": "internal",
       "android": {
         "buildType": "apk"
       },
-      "pnpm": "10.34.9"
+      "pnpm": "10.34.9",
+      "env": {
+        "EXPO_PUBLIC_SUPABASE_URL": "https://oumuyxotmdqbipipntnf.supabase.co",
+        "EXPO_PUBLIC_SUPABASE_PUBLISHABLE_KEY": "sb_publishable_aUmHnyHboWZ6Omp7n_wN3g_Hq-8ocHI"
+      }
     }
   }
 }

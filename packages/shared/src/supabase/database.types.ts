@@ -125,6 +125,7 @@ export type Database = {
       };
       categories: {
         Row: {
+          active: boolean;
           created_at: string;
           id: string;
           kind: Database['public']['Enums']['category_kind'];
@@ -133,6 +134,7 @@ export type Database = {
         };
         ComputedFields: never;
         Insert: {
+          active?: boolean;
           created_at?: string;
           id?: string;
           kind: Database['public']['Enums']['category_kind'];
@@ -140,6 +142,7 @@ export type Database = {
           sort_order?: number;
         };
         Update: {
+          active?: boolean;
           created_at?: string;
           id?: string;
           kind?: Database['public']['Enums']['category_kind'];
